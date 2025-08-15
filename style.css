@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    width: auto;
+    height: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #c7c7c7;
+    border-radius: 10px;
+}
+
+#secao1 {
+    height: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#secao2 {
+    width: auto;
+    height: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+
+label {
+    align-self: self-start;
+}
+
+#usuTitulo, #senhaTitulo {
+    align-self: center;
+    font-size: 120%;
+}
+
+#usu, #senha {
+    width: 20vw;
+}
+
+#cadastrar {
+    margin-top: 20px;
+    padding: 5px;
+    font-size: 125%;
+    background-color: rgb(61, 200, 70);
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+#btnLimpar {
+    margin-top: 20px;
+    padding: 5px;
+    font-size: 90;
+    background-color: rgb(255, 61, 61);
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+#cadastrar:hover, #btnLimpar:hover {
+    filter: brightness(140%);
+    transform: scale(120%);
+}
+
+#containerModoDark {
+    position: absolute;
+    left: 88%;
+    bottom: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p {
+    margin-bottom: 10px
+}
+
+#btnModoEscuro {
+    height: 7vh;
+    width: 6vw;
+    padding: 2px;
+    background-color:#525252;
+    background-color:aliceblue;
+    border: solid black;
+    border-radius: 20px;
+}
+
+#slide {
+    width: 50%;
+    height: 100%;
+    background-color: black;
+    border-radius: 30px;
+    align-self: flex-start;
+}
+
+.animaSlideS_E {
+    animation: animaSlideSE 0.3s ease 0s 1 forwards;
+}
+
+.animaSlideE_S {
+    animation: animaSlideES 0.3s ease 0s 1 forwards;
+}
+
+@keyframes animaSlideSE {
+    100% {transform: translateX(100%);}
+}
+
+@keyframes animaSlideES {
+    0% {transform: translateX(100%);}
+    100% {transform: translateX(0%);}
+}
